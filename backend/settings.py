@@ -27,6 +27,9 @@ class Settings(BaseSettings):
     ALGORITHM: str
     ACCESS_TOKEN_EXPIRE_MINUTES: int
 
+    # Document系
+    DOCUMENT_PATH: str
+
     # ====== 生成後フック：依存値の補完やディレクトリ作成 ======
     def model_post_init(self, __context) -> None:
         # DB_URL が未指定なら DB_PATH から作る
